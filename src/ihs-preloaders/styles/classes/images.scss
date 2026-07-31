@@ -1,0 +1,12 @@
+@use '../root.scss' as root;
+
+@mixin standard_preloader {
+
+    // global constants
+    $pr_width: root.$width_20;
+    $pr_height: $pr_width;
+
+    // properties
+    width: $pr_width;
+    height: $pr_height;
+}

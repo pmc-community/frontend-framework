@@ -1,0 +1,5 @@
+@use '../generic/generic-component.scss' as generic_component with
+(
+    $preloaders: ('.ihsPreloader'),
+    $preloader_containers: ('.ihsPreloaderContainer'),
+);

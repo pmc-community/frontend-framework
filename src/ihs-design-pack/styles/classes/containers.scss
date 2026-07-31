@@ -1,0 +1,35 @@
+@use '../root.scss' as root;
+
+@mixin preloader_container {
+
+    //global constants
+    $c_width: root.$content_width;
+    $c_margin: root.$margin_center;
+
+    //properties
+    width: $c_width;
+    margin: $c_margin;
+}
+
+@mixin full_screen_container {
+    //global constants
+    $c_width: root.$full_vw;
+    $c_height: root.$full_vh;
+
+    //properties
+    width: $c_width;
+    height: $c_height;
+}
+
+@mixin flex_box_space_between_p16 {
+    $b_display: root.$flex;
+    $b_justify_content: root.$space-between;
+    $b_padding: root.$padding_16;
+    $b_vertical_align: root.$vertical_center_items;
+
+    // properties
+    display: $b_display;
+    justify-content: $b_justify_content;
+    padding: $b_padding;
+    align-items: $b_vertical_align;
+}

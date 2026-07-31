@@ -1,0 +1,12 @@
+@use '../root.scss' as root;
+
+@mixin preloader_container {
+
+    //global constants
+    $c_width: root.$content_width;
+    $c_margin: root.$margin_center;
+
+    //properties
+    width: $c_width;
+    margin: $c_margin;
+}

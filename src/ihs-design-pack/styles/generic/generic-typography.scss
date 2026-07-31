@@ -1,0 +1,27 @@
+@use '../functions.scss' as functions;
+@use '../classes/typographies.scss' as typographies;
+
+//variables
+$null_array: ('none') !default;
+$null_value: 'none' !default;
+
+//components
+$white_links: (none) !default;
+$demi_bold_texts: (none) !default;
+
+//styles
+@if ($white_links != $null_array)
+{
+    #{functions.get_combined_selector($white_links)} 
+    {
+        @include typographies.regular_white_link;
+    }
+}
+
+@if ($demi_bold_texts != $null_array)
+{
+    #{functions.get_combined_selector($demi_bold_texts)} 
+    {
+        @include typographies.demibold_text_title;
+    }
+}

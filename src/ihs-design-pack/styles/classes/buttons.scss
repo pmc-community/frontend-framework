@@ -1,0 +1,67 @@
+@use '../root.scss' as root;
+
+@mixin regular_button_group {
+    // global constants
+    $bg_background_color: root.$light_yellow;
+    $bg_padding: root.$padding_5;
+
+    // properties
+    background-color: $bg_background_color;
+    padding: $bg_padding;
+}
+
+
+@mixin regular_button($color, $position) {
+    // global constants
+    $b_background_color_hover: root.$normal_orange;
+    $b_background_color: root.$blue_2;
+    $b_border_top_right_radius: root.$border_radius_3;
+    $b_border_bottom_right_radius: $b_border_top_right_radius;
+    $b_border_top_left_radius: $b_border_top_right_radius;
+    $b_border_bottom_left_radius: $b_border_top_right_radius;
+    $b_margin_left: root.$margin_2;
+    $b_margin_right: $b_margin_left;
+    $b_font_family: root.$ff_default;
+
+    $b_font_weight: root.$default_font_weight;
+
+    @if ($color == 'black') {
+        $b_background_color: root.$black;
+    }
+
+    @if ($color == 'green') {
+        $b_background_color: root.$dark_green;
+    }
+
+    @if ($position == 'first') {
+        $b_border_top_right_radius: root.$border_radius_0;
+        $b_border_bottom_right_radius: root.$border_radius_0;
+    }
+
+    @if ($position == 'last') {
+        $b_border_top_left_radius: root.$border_radius_0;
+        $b_border_bottom_left_radius: root.$border_radius_0;
+    }
+
+    @if ($position == 'middle') {
+        $b_border_top_right_radius: root.$border_radius_0;
+        $b_border_bottom_right_radius: root.$border_radius_0;
+        $b_border_top_left_radius: root.$border_radius_0;
+        $b_border_bottom_left_radius: root.$border_radius_0;
+    }
+
+    //properties
+    margin-right: $b_margin_right !important;
+    margin-left: $b_margin_left !important;
+    background-color:$b_background_color !important;
+    border-top-right-radius: $b_border_top_right_radius !important;
+    border-bottom-right-radius: $b_border_bottom_right_radius !important;
+    border-top-left-radius: $b_border_top_left_radius !important;
+    border-bottom-left-radius: $b_border_bottom_left_radius !important;
+    font-family: $b_font_family !important;
+    font-weight: $b_font_weight !important;
+
+    &:hover {
+        background-color: $b_background_color_hover !important;
+    }
+}

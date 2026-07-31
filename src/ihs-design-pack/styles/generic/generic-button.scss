@@ -1,0 +1,109 @@
+@use '../functions.scss' as functions;
+@use '../classes/buttons.scss' as buttons;
+
+//variables
+$null_array: ('none') !default;
+$null_value: 'none' !default;
+
+//components
+$buttons_regular: ('none') !default;
+
+//black buttons
+$buttons_black_regular: ('none') !default;
+$buttons_black_first: ('none') !default;
+$buttons_black_middle: ('none') !default;
+$buttons_black_last: ('none') !default;
+
+//green buttons
+$buttons_green_regular: ('none') !default;
+$buttons_green_first: ('none') !default;
+$buttons_green_middle: ('none') !default;
+$buttons_green_last: ('none') !default;
+
+//blue buttons
+$buttons_blue_regular: ('none') !default;
+$buttons_blue_first: ('none') !default;
+$buttons_blue_middle: ('none') !default;
+$buttons_blue_last: ('none') !default;
+
+//styles
+@if ($buttons_regular  !=$null_array) {
+    #{functions.get_combined_selector($buttons_regular)} {
+        @include buttons.regular_button ('none', 'none');
+    }
+}
+
+//black buttons
+@if ($buttons_black_regular  !=$null_array) {
+    #{functions.get_combined_selector($buttons_black_regular)} {
+        @include buttons.regular_button ('black', 'none');
+    }
+}
+
+@if ($buttons_black_first  !=$null_array) {
+    #{functions.get_combined_selector($buttons_black_first)} {
+        @include buttons.regular_button ('black', 'first');
+    }
+}
+
+@if ($buttons_black_middle  !=$null_array) {
+    #{functions.get_combined_selector($buttons_black_middle)} {
+        @include buttons.regular_button ('black', 'middle');
+    }
+}
+
+@if ($buttons_black_last  !=$null_array) {
+    #{functions.get_combined_selector($buttons_black_last)} {
+        @include buttons.regular_button ('black', 'last');
+    }
+}
+
+//green buttons
+@if ($buttons_green_regular  !=$null_array) {
+    #{functions.get_combined_selector($buttons_green_regular)} {
+        @include buttons.regular_button ('green', 'none');
+    }
+}
+
+@if ($buttons_green_first  !=$null_array) {
+    #{functions.get_combined_selector($buttons_green_first)} {
+        @include buttons.regular_button ('green', 'first');
+    }
+}
+
+@if ($buttons_green_middle  !=$null_array) {
+    #{functions.get_combined_selector($buttons_green_middle)} {
+        @include buttons.regular_button ('green', 'middle');
+    }
+}
+
+@if ($buttons_green_last  !=$null_array) {
+    #{functions.get_combined_selector($buttons_green_last)} {
+        @include buttons.regular_button ('green', 'last');
+    }
+}
+
+//blue buttons
+@if ($buttons_blue_regular  !=$null_array) {
+    #{functions.get_combined_selector($buttons_blue_regular)} {
+        @include buttons.regular_button ('blue', 'none');
+    }
+}
+
+@if ($buttons_blue_first  !=$null_array) {
+    #{functions.get_combined_selector($buttons_blue_first)} {
+        @include buttons.regular_button ('blue', 'first');
+    }
+}
+
+@if ($buttons_blue_middle  !=$null_array) {
+    #{functions.get_combined_selector($buttons_blue_middle)} {
+        @include buttons.regular_button ('blue', 'middle');
+    }
+}
+
+@if ($buttons_blue_last  !=$null_array) {
+    #{functions.get_combined_selector($buttons_blue_last)} {
+        @include buttons.regular_button ('blue', 'last');
+    }
+}

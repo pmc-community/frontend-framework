@@ -1,0 +1,51 @@
+@use '../classes/buttons.scss' as buttons;
+@use '../functions.scss' as functions;
+@use '../classes/typographies.scss' as typographies;
+
+//variables
+$null_array: ('none') !default;
+$null_value: 'none' !default;
+
+//components
+$btn_groups: (none) !default;
+$black_buttons: (none) !default;
+$green_buttons: (none) !default;
+$body_text_elements: (none) !default;
+
+
+//styles
+// BUTTONS
+@if ($btn_groups != $null_array)
+{
+    #{functions.get_combined_selector($btn_groups)} 
+    {
+        @include buttons.regular_button_group;
+    }
+}
+
+@if ($black_buttons != $null_array)
+{
+    #{functions.get_combined_selector($black_buttons)} 
+    {
+        @include buttons.regular_black_button;
+    }
+}
+
+@if ($green_buttons != $null_array)
+{
+    #{functions.get_combined_selector($green_buttons)} 
+    {
+        @include buttons.regular_green_button;
+    }
+}
+// END BUTTONS
+
+// TEXT
+@if ($body_text_elements != $null_array)
+{
+    #{functions.get_combined_selector($body_text_elements)} 
+    {
+        @include typographies.body_text;
+    }
+}
+// END TEXT

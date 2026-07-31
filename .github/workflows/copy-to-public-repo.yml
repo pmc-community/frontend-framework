@@ -1,0 +1,62 @@
+name: Publish to public repo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Checkout destination
+        uses: actions/checkout@v6
+        with:
+          repository: pmc-community/frontend-framework
+          token: ${{ secrets.DEST_REPO_TOKEN }}
+          path: dest
+          fetch-depth: 0
+
+      - name: Configure Git
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Import source as subtree
+        run: |
+          SRC_REPO="${GITHUB_REPOSITORY##*/}"
+
+          cd dest
+
+          # Add source repository as a temporary remote
+          git remote add source "https://x-access-token:${{ secrets.DEST_REPO_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+
+          git fetch source main
+
+          # First import
+          if [ ! -d "$SRC_REPO" ]; then
+            git subtree add \
+              --prefix="$SRC_REPO" \
+              source \
+              main \
+              --squash
+          else
+            # Subsequent updates
+            git subtree pull \
+              --prefix="$SRC_REPO" \
+              source \
+              main \
+              --squash
+          fi
+
+      - name: Push
+        run: |
+          cd dest
+          git push origin main

@@ -1,0 +1,7 @@
+@use '../generic/generic-component.scss' as generic_component with
+(
+    $btn_groups: ('.snackButtonGroup'),
+    $black_buttons: ('.blackButton'),
+    $green_buttons: ('.greenButton'),
+    $body_text_elements: ('.SnackbarItem-message'),
+);
