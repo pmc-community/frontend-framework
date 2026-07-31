@@ -1,0 +1,216 @@
+{
+    "ihsBEStore": {
+        "1": {
+            "type": "success",
+            "hasConsole": true,
+            "consoleMessage": "Common REDUX store created",
+            "hasSnack": false,
+            "snackMessage": "Common REDUX store created",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "2": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Failed to failed to render store app",
+            "hasSnack": true,
+            "snackMessage": "Failed to failed to render store app",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "3": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Failed to create store",
+            "hasSnack": true,
+            "snackMessage": "Failed to create store",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "4": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Application is not allowed to use the store",
+            "hasSnack": true,
+            "snackMessage": "Application is not allowed to use the store",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "5": {
+            "type": "info",
+            "hasConsole": true,
+            "consoleMessage": "Async reducers were injected",
+            "hasSnack": false,
+            "snackMessage": "",
+            "hasDoc": false,
+            "docLink": "",
+            "supportLink": ""
+        },
+        "6": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Cannot inject async reducers (ACTIONS ERROR). This can happen if the async reducer does not have any defined action or if a duplicate action identifier with already existing actions was found",
+            "hasSnack": true,
+            "snackMessage": "Cannot inject async reducers (ACTIONS ERROR). See console for details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "7": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Found duplicate code or value",
+            "hasSnack": false,
+            "snackMessage": "",
+            "hasDoc": false,
+            "docLink": "",
+            "supportLink": ""
+        },
+        "8": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Cannot inject async reducers (REDUCER ERROR). This can happen if the async reducer information is empty or if a duplicate reducer identifier with already existing reducers was found",
+            "hasSnack": true,
+            "snackMessage": "Cannot inject async reducers (REDUCER ERROR). See console for details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "81": {
+            "type": "warning",
+            "hasConsole": true,
+            "consoleMessage": "Connection to store refused for external app.",
+            "hasSnack": true,
+            "snackMessage": "Connection to store refused for external app. See console for more details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "82": {
+            "type": "warning",
+            "hasConsole": true,
+            "consoleMessage": "Connector request refused for external app.",
+            "hasSnack": true,
+            "snackMessage": "Connector request refused for external app. See console for more details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "83": {
+            "type": "warning",
+            "hasConsole": true,
+            "consoleMessage": "Too many requests to get the store from external app.",
+            "hasSnack": true,
+            "snackMessage": "Too many requests to get the store from external app. See console for more details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "84": {
+            "type": "warning",
+            "hasConsole": true,
+            "consoleMessage": "Connector request refused for external app component.",
+            "hasSnack": true,
+            "snackMessage": "Connector request refused for external app component. See console for more details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+
+        "85": {
+            "type": "warning",
+            "hasConsole": true,
+            "consoleMessage": "Too many requests to get the store from external app component.",
+            "hasSnack": true,
+            "snackMessage": "Too many requests to get the store from external app component. See console for more details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+
+        "9": {
+            "type": "warning",
+            "hasConsole": true,
+            "consoleMessage": "We are using web workers and your browser doen't support this. Some of the functionalites may not be available. Read more here: https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers",
+            "hasSnack": true,
+            "snackMessage": "Can't perform some tasks! See console for details.",
+            "hasDoc": true,
+            "docLink": "https://developer.mozilla.org/en-US/docs/Web/API/Worker",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "10": {
+            "type": "warning",
+            "hasConsole": true,
+            "consoleMessage": "We are using shared web workers and your browser doen't support this. Some of the functionalites may not be available. Read more here: https://developer.mozilla.org/en-US/docs/Web/API/SharedWorker",
+            "hasSnack": true,
+            "snackMessage": "Can't perform some tasks! See console for details.",
+            "hasDoc": true,
+            "docLink": "https://developer.mozilla.org/en-US/docs/Web/API/SharedWorker",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "11": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Web worker not found! This task is performed by a web worker and it seems that the worker file was not found on the server. There is no impact on the other functionalities.",
+            "hasSnack": true,
+            "snackMessage": "Web worker not found! See console for details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "12": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Can't load the web worker because something is wrong with the web worker URL! This task is performed by a web worker and it seems that we cannot reach it. There is no impact on the other functionalities.",
+            "hasSnack": true,
+            "snackMessage": "Web worker cannot be loaded! See console for details.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "13": {
+            "type": "success",
+            "hasConsole": true,
+            "consoleMessage": "Web workers support is active",
+            "hasSnack": false,
+            "snackMessage": "Web workers support is active",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "14": {
+            "type": "warning",
+            "hasConsole": true,
+            "consoleMessage": "There was a problem when testing the web workers support. It may be possible that this feature to not be available.",
+            "hasSnack": false,
+            "snackMessage": "There was a problem when testing the web workers support.",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "15": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Web workers processor was not found! Unable to process the workers preliminary or final results! This may happen if the workers processor file is missing. The worker support may be active and can be used but data sent by workers to main thread cannot be processed. This may not affect the workers that do not send data to the main thread.",
+            "hasSnack": true,
+            "snackMessage": "Web workers processor was not found!",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        },
+        "16": {
+            "type": "error",
+            "hasConsole": true,
+            "consoleMessage": "Unable to process the workers preliminary or final results! This may happen if the workers processor file is missing or the file is found but the reserved function workerProcessor(data) is missing. The worker support may be active and can be used but data sent by workers to main thread cannot be processed. This may not affect the workers that doesn't send data to the main thread.",
+            "hasSnack": true,
+            "snackMessage": "Web workers reserved function was not found!",
+            "hasDoc": true,
+            "docLink": "https://innohub.space/docs",
+            "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+        }
+    }
+}

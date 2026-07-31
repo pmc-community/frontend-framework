@@ -1,0 +1,9 @@
+@use '../root.scss' as root;
+
+@mixin body_text {
+    // global constants
+    $bt_font_family: root.$ff_default;
+
+    // properties
+    font-family: $bt_font_family !important;
+}

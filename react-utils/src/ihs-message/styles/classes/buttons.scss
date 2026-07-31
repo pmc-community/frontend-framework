@@ -1,0 +1,27 @@
+@use '../root.scss' as root;
+
+@mixin regular_button_group {
+    // global constants
+    $bg_background_color: root.$light_yellow;
+    $bg_padding: root.$padding_5;
+
+    // properties
+    background-color: $bg_background_color;
+    padding: $bg_padding;
+}
+
+@mixin regular_black_button {
+    //global constants
+    $b_background_color: root.$black;
+
+    //properties
+    background-color: $b_background_color !important;
+}
+
+@mixin regular_green_button {
+    //global constants
+    $b_background_color: root.$green;
+
+    //properties
+    background-color: $b_background_color !important;
+}

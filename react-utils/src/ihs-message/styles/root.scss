@@ -1,0 +1,226 @@
+//fonts import
+@import url('https://fonts.googleapis.com/css?family=Prompt:300,700');
+@import url('https://fonts.googleapis.com/css?family=Rubik:400,800');
+@import url('https://fonts.googleapis.com/css?family=Roboto:400,900');
+
+//media breakpoints
+$phone: 768px;
+$tablet: 1024px;
+
+@mixin phone {
+    @media only screen and (max-width: $phone) {
+        @content;
+      }
+}
+
+@mixin tablet {
+    @media only screen and (min-width: ($phone + 1px)) and (max-width: $tablet) {
+        @content;
+      }
+}
+
+//color schema
+$color_inherit: inherit;
+$dark_blue: #24273e;
+$blue_1: #0e509a;
+$blue_2: #0366d6;
+
+$dark_grey: #373b41;
+$light_grey: #eaeaea;
+$metal_grey: #fafafa;
+$grey_1: #d5dbdb;
+$grey_2: #eaeded;
+
+$light_blue: #5271ff;
+$green: #23A455;
+$light_green: #7ed957;
+$normal_orange: #ff6200;
+$orange_1: #e76d0c;
+$orange_2: #e15500;
+$orange_3: #f67c1b;
+
+$normal_yellow: #f5df4d;
+$light_yellow: #F8ECB4;
+$white: #fff;
+$black: #000;
+
+//fonts & font weights & font sizes
+$ff_rubik: "Rubik";
+$ff_roboto: "Roboto";
+$ff_prompt: "Prompt";
+$ff_icons: 'Font Awesome 5 Free';
+$ff_default: $ff_prompt;
+
+$default_font_weight: 400;
+$medium_font_weight: 500;
+
+$full_font_size: 100%;
+$font_size_80: 80%;
+$ultra_small_font_size: 2px;
+$small_font_size: 15px;
+$medium_font_size: 18px;
+$medium_large_font_size: 20px;
+$large_font_size: 22px;
+
+$default_em_font_size: 1em;
+$large_em_font_size: 2em;
+$medium_em_font_size: 1.5em;
+
+
+//widths
+$full_width: 100%;
+$width_50p: 50%;
+$width_90: 90%;
+
+$width_400: 400px;
+$width_8: 8px;
+$width_20: 20px;
+$width_25: 25px;
+
+//heights
+$height_auto: auto;
+$height_2: 2px;
+$height_4: 4px;
+$height_30: 30px;
+$height_38: 38px;
+$height_40: 40px;
+$height_62: 62px;
+
+//alignments
+$default_text_align: left;
+$center_text_align: center;
+$right_text_align: right;
+$justify_text_align: justify;
+$default_vertical_align: middle;
+$top_vertical_align: top;
+
+//wrappings
+$default_wrap: break-word;
+$no_wrap: nowrap;
+
+//display modes
+$hidden: none;
+$inline_block: inline-block;
+$inline: inline;
+$block: block;
+$inline_flex: inline-flex;
+$fixed: fixed;
+
+//decorations
+$default_text_decoration: none;
+$default_text_transformation: none;
+
+//display positions
+$pos_relative: relative;
+$pos_absolute: absolute;
+
+$pos_right_0: 0;
+$pos_right_20: 20px;
+$pos_right_3p: 3%;
+
+$pos_left_0: 0;
+$pos_bottom_0: 0;
+$pos_bottom_20: 20px;
+
+$pos_top_0: 0;
+$pos_top_auto: auto;
+
+
+//borders & border radius &border patterns
+$dotted_dark_blue_border: dotted 1px $dark_blue;
+$thick_dark_blue_border: solid 3px $dark_blue;
+$solid_regular_border: solid 1px $light_grey;
+$solid_thick_blue_1_border: solid 3px $blue_1;
+$no_border: 0;
+$dotted_border_orange: 1px dotted $normal_orange;
+
+$default_border_radius: 3px;
+$border_radius_0: 0;
+$border_radius_2: 2px;
+$border_radius_4: 4px;
+$border_radius_8: 8px;
+$border_radius_50p: 50%;
+$orange_button_border_color_pattern: $orange_1 $orange_2 $orange_2;
+$grey_button_border_pattern: 1px solid $grey_1;
+
+
+
+//paddings & padding patterns
+$desktop_default_padding: 20px;
+$small_padding: 2px;
+$padding_2: 2px;
+$padding_3: 3px;
+$padding_4: 4px;
+$padding_5: 5px;
+$padding_7: 7px;
+$padding_8: 8px;
+$padding_10: 10px;
+$padding_12: 12px;
+$padding_15: 15px;
+$padding_20: 20px;
+$padding_30: 30px;
+$padding_50: 50px;
+$pattern_context_menu_item_padding: 10px 5px 10px 10px;
+$pattern_medium_orange_button_padding: 8px 30px 8px 30px;
+$no_padding: 0;
+$pattern_button_group_icon_padding: 0 2px 0px 0px;
+$pattern_button_group_icon__mobile_padding: 0 2px 0px 0px;
+
+//margins & margins patterns
+$default_margin: 20px;
+$default_margin_mobile: 10px;
+$margin_negative_10: -10px;
+$no_margin: 0px;
+$margin_2: 2px;
+$margin_4: 4px;
+$margin_5: 5px;
+$margin_6: 6px;
+$margin_8: 8px;
+$margin_10: 10px;
+$margin_20: 20px;
+$margin_30: 30px;
+$margin_50: 50px;
+$margin_center: auto;
+
+$margin_10p: 10%;
+
+//cursors and mouse pointers
+$inline_menu_anchor_pointer: zoom-in;
+$default_pointer: auto;
+$button_pointer: pointer;
+$additional_information: context-menu;
+
+//line heights
+$lh_base: 1em;
+$lh_ultra_small: 0.1em;
+$lh_20: 20px;
+$lh_22: 22px;
+$lh_1_6: 1.6em;
+
+//outilines
+$no_outline: 0;
+
+//shadows
+$default_text_shadow: rgba(0,0,0,.05) 0 1px 0;
+$default_box_shadow: inset 0 1px 0 hsla(0,0%,100%,.2);
+$grey_box_shadow: inset 0 1px 0 hsla(0,0%,100%,.6);
+$no_shadow: none;
+
+//gradients
+$orange_button_gradient: linear-gradient(180deg, $orange_3 0, $orange_2);
+$orange_button_gradient_hover: linear-gradient(90deg,$orange_3 0, $orange_2);
+$grey_button_gradient: linear-gradient(180deg, $metal_grey 0, $grey_2);
+$grey_button_gradient_hover: linear-gradient(90deg, $metal_grey 0, $grey_2);
+
+//filters
+$default_filter: none;
+
+//overflows
+$default_overflow: hidden;
+
+//lists & list bullets
+$default_bullet: disc;
+$bullet_arrow_right: disclosure-closed;
+
+//iconv
+$i_check: '\f058';

@@ -1,0 +1,70 @@
+{
+    "appComponents" : [
+        {"id": 1, "name": "c1", "rootDiv":"rD1"},
+        {"id": 2, "name": "c2", "rootDiv":"rD2"},
+        {"id": 3, "name": "c3", "rootDiv":"rD3"},
+        {"id": 4, "name": "c4", "rootDiv":"rD4"}
+    ],
+    "appWorkers": [
+        {"id": 1, "workerId": "worker-1.js", "instances": 2},
+        {"id": 2, "workerId": "worker-2.js", "instances": 3},
+        {"id": 3, "workerId": "worker-3.js", "instances": 1},
+        {"id": 4, "workerId": "worker-4.js", "instances": 0}
+    ],
+    "appWorkersInstances": [
+        {
+            "id": 1, 
+            "workerId":"worker-1.js",
+            "workerInstanceId": "worker-1 instance-1",
+            "workerApp": "worker-1 app", 
+            "workerPath": "https://worker-1.path", 
+            "workerClass": "CW1I1", 
+            "started": 1784203488876
+        },
+        {
+            "id": 2, 
+            "workerId":"worker-1.js",
+            "workerInstanceId": "worker-1 instance-2",
+            "workerApp": "worker-1 app", 
+            "workerPath": "https://worker-1.path", 
+            "workerClass": "CW1I2", 
+            "started": 1784203527496
+        },
+        {
+            "id": 3, 
+            "workerId":"worker-2.js",
+            "workerInstanceId": "worker-2 instance-1",
+            "workerApp": "worker-2 app", 
+            "workerPath": "https://worker-2.path", 
+            "workerClass": "CW2I1", 
+            "started": 1784203495128
+        },
+        {
+            "id": 4, 
+            "workerId":"worker-2.js",
+            "workerInstanceId": "worker-2 instance-2",
+            "workerApp": "worker-2 app", 
+            "workerPath": "https://worker-2.path", 
+            "workerClass": "CW2I2", 
+            "started": 1784203503600
+        },
+        {
+            "id": 5, 
+            "workerId":"worker-2.js",
+            "workerInstanceId": "worker-2 instance-3",
+            "workerApp": "worker-2 app", 
+            "workerPath": "https://worker-2.path", 
+            "workerClass": "CW2I3", 
+            "started": 1784203535943
+        },
+        {
+            "id": 6, 
+            "workerId":"worker-3.js",
+            "workerInstanceId": "worker-3 instance-1",
+            "workerApp": "worker-3 app", 
+            "workerPath": "https://worker-3.path", 
+            "workerClass": "CW3I1", 
+            "started": 1784203499460
+        }
+    ]
+}

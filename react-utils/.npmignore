@@ -1,0 +1,7 @@
+NOTES/
+up.bat
+up
+.npmrc
+node_modules/
+*.md
+mobile-debug.md

@@ -1,0 +1,9 @@
+@use './root.scss' as root;
+
+@function get_combined_selector($components) {
+    $selector: '';
+    @each $component in $components {
+        $selector: $selector + $component + ',';
+    }
+    @return $selector;
+}

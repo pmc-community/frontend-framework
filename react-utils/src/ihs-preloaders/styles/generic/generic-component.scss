@@ -1,0 +1,29 @@
+@use '../classes/images.scss' as images;
+@use '../classes/containers.scss' as containers;
+@use '../functions.scss' as functions;
+
+//variables
+$null_array: ('none') !default;
+$null_value: 'none' !default;
+
+//components
+$preloaders: (none) !default;
+$preloader_containers: (none) !default;
+
+//styles
+
+@if ($preloaders != $null_array)
+{
+    #{functions.get_combined_selector($preloaders)} 
+    {
+        @include images.standard_preloader;
+    }
+}
+
+@if ($preloader_containers != $null_array)
+{
+    #{functions.get_combined_selector($preloader_containers)} 
+    {
+        @include containers.preloader_container;
+    }
+}

@@ -1,0 +1,29 @@
+@use '../root.scss' as root;
+
+@mixin regular_white_link {
+    
+    //global constants
+    $l_color: root.$white;
+    $l_color_hover: root.$white;
+    $l_font_family: root.$ff_default;
+    $l_font_weight: root.$default_font_weight;
+    $l_text_decoration: root.$default_text_decoration;
+
+    //properties
+    color: $l_color !important;
+    font-family: $l_font_family !important;
+    font-weight: $l_font_weight !important;
+    text-decoration: $l_text_decoration !important;
+
+    &:hover {
+        color:$l_color_hover !important;
+        text-decoration: $l_text_decoration !important;
+    }
+}
+
+@mixin demibold_text_title {
+    $dtt_font_weight: root.$demibold_font_weight;
+
+    // properties
+    font-weight: $dtt_font_weight !important;
+}

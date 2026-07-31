@@ -1,0 +1,16 @@
+@use '../functions.scss' as functions;
+@use '../classes/containers.scss' as containers;
+
+//variables
+$null_array: ('none') !default;
+$null_value: 'none' !default;
+
+//components
+$boxes_flex_space_between_16p: ('none') !default;
+
+//styles
+@if ($boxes_flex_space_between_16p != $null_array) {
+    #{functions.get_combined_selector($boxes_flex_space_between_16p)} {
+        @include containers.flex_box_space_between_p16 ();
+    }
+}

@@ -1,0 +1,16 @@
+@use '../functions.scss' as functions;
+@use '../classes/containers.scss' as containers;
+
+//variables
+$null_array: ('none') !default;
+$null_value: 'none' !default;
+
+//components
+$drawers_full_width: ('none') !default;
+
+//styles
+@if ($drawers_full_width != $null_array) {
+    #{functions.get_combined_selector($drawers_full_width)} {
+        @include containers.full_screen_container ();
+    }
+}
