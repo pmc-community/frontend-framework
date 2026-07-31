@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React utils - APP1</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@innohub/react-utils@latest/dist/assets/index.css">
+
+  </head>
+  <body>
+    <div id="main" class="mx-4 p-2 p-md-5">
+      <style>
+        @media (max-width: 767.98px) {
+          .custom-mobile-width {
+              width: 100% !important;
+              max-width: 100% !important;
+              flex: 0 0 100%;
+          }
+
+          .custom-mobile-row {
+            display: flex !important;
+            flex-wrap: nowrap !important;
+            overflow-x: auto !important;
+          }
+
+          .custom-intro-height {
+            height: 250px !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+          }
+
+          .custom-worker-height {
+            height: 400px !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+          }
+
+        }
+      </style>
+
+      <div id="ihs_admin_backend_store_app"></div>
+
+      <div id="ihs_message_hub_app"></div>
+      
+      <div class="custom-intro-height mb-4 mt-4 border border-secondary-subtle border-opacity-10 rounded w100">
+        <div class="row column-gap-3 ">
+          <h2 class="fw-bold pt-4 px-4">React Utils App 1</h2>
+          <p class="fs-6 fw-medium px-4 pb-4 mb-0">
+            React Utils App1 (ruApp1) is not a traditional React application. Instead, it consists of a collection of independent React components, each rendered separately while sharing a common Redux store provided by an <span class="fs-6 badge text-bg-primary">external store provider</span>. Each component is mounted into its own root container, allowing components to be placed anywhere within the page. In addition, the application can integrate with an <span class="fs-6 badge text-bg-warning">external message hub</span> to display toast-style notifications in the user interface and/or log text messages to the browser console. Last, but not least it demonstrates how to use the <span class="fs-6 badge text-bg-success">web workers support</span> provided by the same external store provider. The primary purpose of ruApp1 is to demonstrate the capabilities of the React Utils library, including its Redux store integration and message hub provider. The codebase illustrates how to leverage the React Utils library to build applications without the need to implement the standard Redux boilerplate, enabling developers to focus on application logic rather than state management infrastructure.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center p-2 d-md-none mb-4 bg-success-subtle rounded fw-semibold">
+        👇 Swipe components 👇
+      </div>
+
+      <div class="text-center px-2">
+        <div class="custom-mobile-row  row column-gap-3">
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app1-c1-root"></div>
+          </div>
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app1-c2-root"></div>
+          </div>
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app1-c3-root"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center p-2 d-md-none mt-4 bg-success-subtle rounded fw-semibold">
+        👆 Swipe components 👆
+      </div>
+
+      <div class="text-center p-2 d-md-none my-4 bg-primary-subtle rounded fw-semibold">
+        👇 Swipe for state changes 👇
+      </div>
+
+      <div class="px-2 my-4">
+        <div class="custom-mobile-row  row column-gap-3">
+          <div class="col-4 custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <p class="fs-6 fw-medium p-4 mb-0  overflow-y-auto" style="height: 200px">
+              React Utils App1 (ruApp1) subscribes to changes in the shared Redux store and receives notifications for all state updates, regardless of which application or component initiated the change. These updates may originate from any ruApp1 component or from components belonging to other applications hosted on the same page. For demonstration purposes, ruApp1 responds to store updates by logging the state changes to the browser console. <span class="text-primary">Open the developer tools console to view the logged events and observe the store update notifications in real time</span>.
+            </p>
+          </div>
+
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1 bg-black p-0">
+            <div id="state_changes" style="height: 200px; font-size: 15px;" class="p-4 overflow-y-auto"></div>
+          </div>
+          
+        </div>
+      </div>
+
+      <div class="text-center p-2 d-md-none mb-4 bg-primary-subtle rounded fw-semibold">
+        👆 Swipe for state changes 👆
+      </div>
+
+      <div class="text-center p-2 d-md-none my-4 bg-danger-subtle rounded fw-semibold">
+        👇 Swipe for info 👇
+      </div>
+      <div class="px-2">
+        <div class="custom-mobile-row  row column-gap-3">
+          <div class="custom-worker-height col-8 custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="p-4" id="ru-app1-cw-root"></div>
+          </div>
+
+          <div class="custom-worker-height custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1 d-md-flex align-items-center">
+            <div class="p-4" id="web_workers_brief">
+              <p class="fw-medium overflow-y-auto mb-0">
+                The demo scenario can launch and stop multiple instances of 3 workers. Workers just fill in the related progress bars.
+                Workers can be stopped in 2 ways: <span class="fs-6 badge text-bg-danger">hard stop</span> and <span class="fs-6 badge text-bg-primary">controlled stop</span>. <span class="text-danger">Hard stop</span>(Worker 1 and Worker 3) means terminating the worker in the point where it is. In this case, redux store will contain the last result returned by the worker. <span class="text-primary">Controlled stop</span>(Worker 2) means resetting and cleanning up the worker. In this case, redux store will contain the a value that is returned by the controlled termination. Use Redux Dev tools and inspect <strong class="text-success">ruApp1Root / ihsRUApp1Workers / workersResults</strong> to see what values are returned by workers. Use also the browser console for more information. Select a worker instance from the dark boxes, click on data and check the browser console to see worker's behavior when receiving new data. 
+              </p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+      <div class="text-center p-2 d-md-none my-4 bg-danger-subtle rounded fw-semibold">
+        👆 Swipe for info 👆
+      </div>
+
+      <div id="ihs_waf_admin_app" style="position: fixed; top:20px; right:20px"></div>
+
+      <script type="module" src="/src/main.tsx"></script>
+
+      <script src="https://cdn.jsdelivr.net/npm/@innohub/react-utils@2.5.50/dist/assets/index.js"></script>
+      
+    </div>
+
+  </body>
+</html>

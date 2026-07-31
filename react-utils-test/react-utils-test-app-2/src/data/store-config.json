@@ -1,0 +1,5 @@
+{
+    "stateChangeExclusions": [
+        "ruApp1Root/ihsRUApp1Workers/workersResults"
+    ]
+}

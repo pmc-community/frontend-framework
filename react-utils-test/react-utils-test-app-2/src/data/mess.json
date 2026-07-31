@@ -1,0 +1,72 @@
+{
+    "1": {
+        "type": "success",
+        "hasConsole": true,
+        "consoleMessage": "ruAPpp2 connected to the store",
+        "hasSnack": true,
+        "snackMessage": "ruAPpp2 connected to the store",
+        "hasDoc": false,
+        "docLink": "",
+        "supportLink": ""
+    },
+    "2": {
+        "type": "error",
+        "hasConsole": true,
+        "consoleMessage": "Cannot connect app to the store",
+        "hasSnack": true,
+        "snackMessage": "Cannot connect app to the store",
+        "hasDoc": true,
+        "docLink": "https://docaroo.innohub.space",
+        "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+    },
+    "21": {
+        "type": "warning",
+        "hasConsole": true,
+        "consoleMessage": "Cannot register a component. The component will be rendered but some store ops may be not possible.",
+        "hasSnack": true,
+        "snackMessage": "Cannot register a component. Details in console...",
+        "hasDoc": true,
+        "docLink": "https://docaroo.innohub.space",
+        "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+    },
+    "3": {
+        "type": "info",
+        "hasConsole": true,
+        "consoleMessage": "Injecting async reducers",
+        "hasSnack": false,
+        "snackMessage": "",
+        "hasDoc": false,
+        "docLink": "",
+        "supportLink": ""
+    },
+    "4": {
+        "type": "info",
+        "hasConsole": true,
+        "consoleMessage": "Message from component 1",
+        "hasSnack": true,
+        "snackMessage": "Message from component 1",
+        "hasDoc": false,
+        "docLink": "",
+        "supportLink": ""
+    },
+    "5": {
+        "type": "warning",
+        "hasConsole": true,
+        "consoleMessage": "Message from component 2",
+        "hasSnack": true,
+        "snackMessage": "Message from component 2",
+        "hasDoc": true,
+        "docLink": "https://docaroo.innohub.space",
+        "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+    },
+    "6": {
+        "type": "error",
+        "hasConsole": true,
+        "consoleMessage": "Message from component 3",
+        "hasSnack": true,
+        "snackMessage": "Message from component 3",
+        "hasDoc": true,
+        "docLink": "https://docaroo.innohub.space",
+        "supportLink": "https://innohub.space/eng/mypmc/technical-support/"
+    }
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React utils - APP2</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@innohub/react-utils@latest/dist/assets/index.css">
+
+  </head>
+  <body>
+    <div id="main" class="mx-4 p-2 p-md-5">
+      <style>
+        @media (max-width: 767.98px) {
+          .custom-mobile-width {
+              width: 100% !important;
+              max-width: 100% !important;
+              flex: 0 0 100%;
+          }
+
+          .custom-mobile-row {
+            display: flex !important;
+            flex-wrap: nowrap !important;
+            overflow-x: auto !important;
+          }
+
+          .custom-intro-height {
+            height: 250px !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+          }
+
+          .custom-worker-height {
+            height: 400px !important;
+            overflow-y: auto;
+            overflow-x: hidden;
+          }
+
+        }
+      </style>
+
+      <div id="ihs_admin_backend_store_app"></div>
+
+      <div id="ihs_message_hub_app"></div>
+      
+      <div class="mb-4 mt-4 border border-secondary-subtle border-opacity-10 rounded w100">
+        <div class="row column-gap-3 ">
+          <h2 class="fw-bold pt-4 px-4">React Utils App 2</h2>
+          <p class="fs-6 fw-medium px-4 pb-2 mb-0">
+            React Utils App2 (ruApp2) is demonstrating the integration of two apps with the frontend framework react-utils. Apps shares the same redux store, messaging hub and workers support. Click the button below to see more details about the first test app.
+            <div class="px-4">
+              <a style="cursor: pointer" class="btn btn-primary " role="button" aria-disabled="true" href="https://ruapp1.innohub.space" target="_blank">React Utils App 1</a>
+            </div>
+          </p>
+        </div>
+      </div>
+
+
+      <div class="text-center p-2 d-md-none mb-4 bg-success-subtle rounded fw-semibold">
+        👇 Swipe components 👇
+      </div>
+
+      <div class="text-center px-2">
+        <div class="custom-mobile-row  row column-gap-3">
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app2-c1-root"></div>
+          </div>
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app2-c2-root"></div>
+          </div>
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app2-c3-root"></div>
+          </div>
+        </div>
+      </div >
+
+      <div class="text-center px-2">
+        <div class="custom-mobile-row  row column-gap-3">
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app1-c1-root"></div>
+          </div>
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app1-c2-root"></div>
+          </div>
+          <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+            <div class="col4 p-4" id="ru-app1-c3-root"></div>
+          </div>
+          
+        </div>
+      </div>
+
+      <div class="custom-mobile-width col border border-secondary-subtle border-opacity-10 rounded my-1">
+        <div class="col4 p-4" id="ru-app1-cw-root"></div>
+      </div>
+
+
+      <div class="text-center p-2 d-md-none mt-4 bg-success-subtle rounded fw-semibold">
+        👆 Swipe components 👆
+      </div>
+
+      <div id="ihs_waf_admin_app" style="position: fixed; top:20px; right:20px"></div>
+
+      <script type="module" src="/src/main.tsx"></script>
+
+      <script
+        type = "module"
+        src = "https://cdn.jsdelivr.net/npm/@innohub/react-utils-test-app-1@2.0.13/dist/assets/index.js"
+        data-app-name="ruApp1-workers"
+        data-workers-base="https://cdn.jsdelivr.net/npm/@innohub/react-utils-test-app-1@2.0.13/dist/ruApp1/workers"
+        vite-ignore
+      ></script>
+
+      <script src="https://cdn.jsdelivr.net/npm/@innohub/react-utils@2.5.50/dist/assets/index.js"></script>
+
+    </body>
+</html>
